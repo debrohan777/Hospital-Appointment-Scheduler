@@ -1,7 +1,7 @@
 # Hospital Appointment Scheduler — Team SPRint (CS 393)
 
 A menu-driven Python console application for managing hospital doctors and scheduling patient appointments with a live IST (India) clock, automatic end-of-day cutoff, and real-time double-booking conflict detection.
-     egwiugheriutwh
+
 ## Team Details
 - **Team Name:** SPRint (Team No. 20)
 - **Section:** CSE(3)-Y
